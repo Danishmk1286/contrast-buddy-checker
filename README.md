@@ -1,4 +1,4 @@
-# 🎨 Smart Color Contrast Assistant · AI-Driven WCAG Checker
+# 🎨 A11y Color Contrast Assistant · AI-Driven WCAG Checker
 
 ![WCAG 2.2 Compliant](https://img.shields.io/badge/WCAG-2.2-22C55E?style=for-the-badge&logo=accessibility&logoColor=white)
 ![React](https://img.shields.io/badge/React-18.2-61DAFB?style=for-the-badge&logo=react&logoColor=black)
